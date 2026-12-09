@@ -59,21 +59,10 @@ uv run prek run
 
 ### Run RHFest locally
 
-The workflow and pre-commit hook use RHFest v4.0.0. The hook installs RHFest
-in an isolated Python environment and requires Python 3.12+; the template's
-Python 3.13 environment satisfies this requirement. Docker is no longer needed.
-The native GitHub Action provisions its own Python runtime through uv.
-
-Run only the configured RHFest hook from the repository root:
+The RHFest v4 hook requires Python 3.12+ (covered by this template's Python 3.13). Run it from the repository root without Docker:
 
 ```bash
 uv run prek run rhfest --all-files
-```
-
-You can also run the same release directly without installing the hooks:
-
-```bash
-uvx --python 3.12 rhfest@4.0.0
 ```
 
 ## License
