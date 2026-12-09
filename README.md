@@ -57,6 +57,14 @@ To manual run only on the staged files, use the following command:
 uv run prek run
 ```
 
+### Run RHFest locally
+
+The RHFest v4 hook requires Python 3.12+ (covered by this template's Python 3.13). Run it from the repository root without Docker:
+
+```bash
+uv run prek run rhfest --all-files
+```
+
 ## License
 
 Distributed under the **MIT** License. See [`LICENSE`](LICENSE) for more information.
